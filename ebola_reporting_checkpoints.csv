@@ -1,0 +1,9 @@
+report_date,country,confirmed_cases,confirmed_deaths,recovered,source_name,source_url,change_since_previous_report,days_since_previous_report,average_reported_change_per_day,case_fatality_ratio
+2026-05-21,DRC,83,9,,WHO DON603,https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON603,,,,0.10843373493975904
+2026-05-27,DRC,125,17,,WHO DON605,https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON605,42.0,6.0,7.0,0.136
+2026-06-06,DRC,515,91,12.0,WHO DON606,https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON606,390.0,10.0,39.0,0.1766990291262136
+2026-06-09,DRC,635,127,,DRC Ministry of Health via ECDC,https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda,120.0,3.0,40.0,0.2
+2026-05-21,Uganda,2,1,,WHO DON603,https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON603,,,,0.5
+2026-05-29,Uganda,9,1,,WHO DON605,https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON605,7.0,8.0,0.875,0.1111111111111111
+2026-06-06,Uganda,19,2,5.0,WHO DON606,https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON606,10.0,8.0,1.25,0.10526315789473684
+2026-06-10,Uganda,19,2,5.0,Uganda Ministry of Health via ECDC,https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda,0.0,4.0,0.0,0.10526315789473684
